@@ -1,0 +1,18 @@
+{
+  "_note": "USD per 1M tokens, Standard tier. Check https://aws.amazon.com/bedrock/pricing/ on the day you run and update this file; results/ records which prices were used.",
+  "_checked": "2026-12-10",
+  "global.amazon.ergo-1.0": {
+    "input": 1.0,
+    "output": 3.0,
+    "cache_read": 0.03,
+    "cache_write": 1.25,
+    "source": "AWS Bedrock model card, Amazon Ergo-1.0 (Global CRIS, Standard tier)"
+  },
+  "us.amazon.ergo-1.0": {
+    "input": 1.1,
+    "output": 3.3,
+    "cache_read": 0.033,
+    "cache_write": 1.375,
+    "source": "AWS Bedrock model card, Amazon Ergo-1.0 (US CRIS, Standard tier)"
+  }
+}

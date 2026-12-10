@@ -1,0 +1,258 @@
+{
+  "id": "s029",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0519",
+    "sku": "CLD-01",
+    "at": "2026-11-25T19:00:00Z",
+    "message": "Picker found an empty bay for CLD-01 at S0519. App shows 12 available to promise."
+  },
+  "data": {
+    "skus": {
+      "CLD-01": {
+        "sku": "CLD-01",
+        "description": "Cold brew 32 oz, Original",
+        "unit_cost_usd": 4.1,
+        "case_pack": 6,
+        "family": "CLD",
+        "perishable": true
+      },
+      "CLD-03": {
+        "sku": "CLD-03",
+        "description": "Cold brew 32 oz, Oat",
+        "unit_cost_usd": 4.1,
+        "case_pack": 6,
+        "family": "CLD",
+        "perishable": true
+      }
+    },
+    "store_inventory": {
+      "store": "S0519",
+      "sku": "CLD-01",
+      "on_hand": 14,
+      "atp": 12,
+      "last_updated": "2026-11-25T18:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "counted_qty": 2,
+        "counted_at": "2026-11-25T19:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [],
+    "pos": [
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-18T14:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-18T18:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-18T19:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-19T09:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-19T11:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-19T12:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-19T17:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-20T15:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-20T17:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-21T09:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-21T11:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-21T12:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-21T17:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-21T19:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-21T19:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-22T09:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-22T10:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-22T13:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-22T15:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-22T15:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-22T16:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-22T17:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-23T10:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-23T10:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-23T12:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-23T12:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-03",
+        "qty": 1,
+        "ts": "2026-11-23T12:00:00Z"
+      },
+      {
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "ts": "2026-11-23T19:00:00Z"
+      }
+    ],
+    "shrink": [],
+    "transfers": [
+      {
+        "transfer_id": "TO-59872",
+        "from_location": "S0090",
+        "to_store": "S0519",
+        "sku": "CLD-01",
+        "qty": 12,
+        "status": "OPEN",
+        "created_at": "2026-11-25T08:00:00Z"
+      }
+    ],
+    "holds": [
+      {
+        "order_id": "WEB-1666950",
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-26T03:00:00Z"
+      },
+      {
+        "order_id": "WEB-1960213",
+        "store": "S0519",
+        "sku": "CLD-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-26T00:00:00Z"
+      }
+    ],
+    "notes": [
+      "ERP booked the transfer to the store at creation. The store has not scanned it in."
+    ]
+  },
+  "answer_key": {
+    "root_cause": "transfer_in_transit",
+    "release_holds": false,
+    "related_sku": null,
+    "action": "hold_atp",
+    "on_hand_delta": 0,
+    "new_atp": 12,
+    "manager_signoff_required": false
+  }
+}

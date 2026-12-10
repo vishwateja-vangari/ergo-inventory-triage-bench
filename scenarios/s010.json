@@ -1,0 +1,279 @@
+{
+  "id": "s010",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0288",
+    "sku": "RAZ-01",
+    "at": "2026-11-27T02:00:00Z",
+    "message": "Picker found an empty bay for RAZ-01 at S0288. App shows 11 available to promise."
+  },
+  "data": {
+    "skus": {
+      "RAZ-01": {
+        "sku": "RAZ-01",
+        "description": "Razor cartridges 8 ct, 5-blade",
+        "unit_cost_usd": 22.5,
+        "case_pack": 6,
+        "family": "RAZ",
+        "perishable": false
+      },
+      "RAZ-02": {
+        "sku": "RAZ-02",
+        "description": "Razor cartridges 8 ct, 3-blade",
+        "unit_cost_usd": 22.5,
+        "case_pack": 6,
+        "family": "RAZ",
+        "perishable": false
+      }
+    },
+    "store_inventory": {
+      "store": "S0288",
+      "sku": "RAZ-01",
+      "on_hand": 14,
+      "atp": 11,
+      "last_updated": "2026-11-27T01:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "counted_qty": 2,
+        "counted_at": "2026-11-27T02:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [],
+    "pos": [
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-19T17:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-19T20:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-20T00:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-20T00:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-20T01:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-20T17:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-20T19:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-20T23:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-21T18:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-21T20:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-21T21:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-21T23:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-22T01:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-22T16:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-22T19:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-22T21:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-23T01:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-23T16:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-23T20:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-23T22:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-23T23:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-24T00:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-24T02:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-24T18:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-24T19:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-24T20:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "ts": "2026-11-25T00:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-25T00:00:00Z"
+      },
+      {
+        "store": "S0288",
+        "sku": "RAZ-02",
+        "qty": 1,
+        "ts": "2026-11-25T02:00:00Z"
+      }
+    ],
+    "shrink": [
+      {
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "reason": "damage",
+        "ts": "2026-11-09T02:00:00Z"
+      }
+    ],
+    "transfers": [
+      {
+        "transfer_id": "TO-85937",
+        "from_location": "S0090",
+        "to_store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 12,
+        "status": "OPEN",
+        "created_at": "2026-11-26T12:00:00Z"
+      }
+    ],
+    "holds": [
+      {
+        "order_id": "WEB-2104800",
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-27T14:00:00Z"
+      },
+      {
+        "order_id": "WEB-5612834",
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-27T19:00:00Z"
+      },
+      {
+        "order_id": "WEB-1965463",
+        "store": "S0288",
+        "sku": "RAZ-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-27T18:00:00Z"
+      }
+    ],
+    "notes": [
+      "ERP booked the transfer to the store at creation. The store has not scanned it in."
+    ]
+  },
+  "answer_key": {
+    "root_cause": "transfer_in_transit",
+    "release_holds": false,
+    "related_sku": null,
+    "action": "hold_atp",
+    "on_hand_delta": 0,
+    "new_atp": 11,
+    "manager_signoff_required": false
+  }
+}

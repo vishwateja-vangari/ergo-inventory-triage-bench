@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+results/mock*.jsonl
+# Your own spend ledger. results/study-spend.json is the ledger from the published study.
+results/spend.json

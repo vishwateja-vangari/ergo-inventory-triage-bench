@@ -1,0 +1,260 @@
+{
+  "id": "s041",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0112",
+    "sku": "YOG-02",
+    "at": "2026-11-24T02:00:00Z",
+    "message": "Picker found an empty bay for YOG-02 at S0112. App shows 17 available to promise."
+  },
+  "data": {
+    "skus": {
+      "YOG-02": {
+        "sku": "YOG-02",
+        "description": "Greek yogurt 5.3 oz, Blueberry",
+        "unit_cost_usd": 0.89,
+        "case_pack": 12,
+        "family": "YOG",
+        "perishable": true
+      },
+      "YOG-03": {
+        "sku": "YOG-03",
+        "description": "Greek yogurt 5.3 oz, Vanilla",
+        "unit_cost_usd": 0.89,
+        "case_pack": 12,
+        "family": "YOG",
+        "perishable": true
+      }
+    },
+    "store_inventory": {
+      "store": "S0112",
+      "sku": "YOG-02",
+      "on_hand": 17,
+      "atp": 17,
+      "last_updated": "2026-11-24T01:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "counted_qty": 2,
+        "counted_at": "2026-11-24T02:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [],
+    "pos": [
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-16T16:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-16T17:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-16T19:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-16T21:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-16T22:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-16T23:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-17T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-17T02:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-17T17:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-17T18:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-17T19:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-17T21:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-18T02:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-18T19:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-18T20:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-19T16:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-19T18:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-19T20:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-19T21:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-20T01:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-20T17:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-20T18:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-20T23:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-21T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-21T02:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-21T18:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-21T20:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-21T20:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-03",
+        "qty": 1,
+        "ts": "2026-11-21T23:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "ts": "2026-11-22T02:00:00Z"
+      }
+    ],
+    "shrink": [
+      {
+        "store": "S0112",
+        "sku": "YOG-02",
+        "qty": 1,
+        "reason": "damage",
+        "ts": "2026-11-09T02:00:00Z"
+      }
+    ],
+    "transfers": [],
+    "holds": [],
+    "notes": [
+      "Picker note: cooler alarm logged overnight two days ago."
+    ]
+  },
+  "answer_key": {
+    "root_cause": "unrecorded_shrink",
+    "release_holds": false,
+    "related_sku": null,
+    "action": "post_shrink",
+    "on_hand_delta": -15,
+    "shrink_reason_hint": "spoilage",
+    "new_atp": 2,
+    "manager_signoff_required": false
+  }
+}

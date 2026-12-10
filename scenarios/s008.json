@@ -1,0 +1,278 @@
+{
+  "id": "s008",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0147",
+    "sku": "ESP-02",
+    "at": "2026-11-24T23:00:00Z",
+    "message": "Picker found an empty bay for ESP-02 at S0147. App shows 13 available to promise."
+  },
+  "data": {
+    "skus": {
+      "ESP-02": {
+        "sku": "ESP-02",
+        "description": "Espresso pods 30 ct, Medium",
+        "unit_cost_usd": 13.6,
+        "case_pack": 8,
+        "family": "ESP",
+        "perishable": false
+      },
+      "ESP-03": {
+        "sku": "ESP-03",
+        "description": "Espresso pods 30 ct, Decaf",
+        "unit_cost_usd": 13.6,
+        "case_pack": 8,
+        "family": "ESP",
+        "perishable": false
+      }
+    },
+    "store_inventory": {
+      "store": "S0147",
+      "sku": "ESP-02",
+      "on_hand": 14,
+      "atp": 13,
+      "last_updated": "2026-11-24T22:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "counted_qty": 0,
+        "counted_at": "2026-11-24T23:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [
+      {
+        "asn_id": "ASN-185587",
+        "store": "S0147",
+        "sku": "ESP-02",
+        "shipped_qty": 2,
+        "shipped_uom": "EACH",
+        "received_qty": 2,
+        "received_uom": "CASE",
+        "received_at": "2026-11-22T22:00:00Z"
+      }
+    ],
+    "pos": [
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-17T13:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-17T17:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-17T19:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-17T19:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-17T21:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-17T21:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-18T13:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-18T15:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-18T16:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-18T18:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-18T18:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-18T19:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-18T21:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-19T18:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-19T22:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-19T23:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-20T13:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-20T13:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-20T13:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-20T15:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-20T15:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-21T14:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-21T14:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-21T16:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-21T19:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-21T21:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "ts": "2026-11-22T18:00:00Z"
+      },
+      {
+        "store": "S0147",
+        "sku": "ESP-03",
+        "qty": 1,
+        "ts": "2026-11-22T23:00:00Z"
+      }
+    ],
+    "shrink": [],
+    "transfers": [
+      {
+        "transfer_id": "TO-93051",
+        "from_location": "DC07",
+        "to_store": "S0147",
+        "sku": "ESP-02",
+        "qty": 8,
+        "status": "RECEIVED",
+        "created_at": "2026-11-16T23:00:00Z"
+      }
+    ],
+    "holds": [
+      {
+        "order_id": "WEB-5472216",
+        "store": "S0147",
+        "sku": "ESP-02",
+        "qty": 1,
+        "promised_pickup": "2026-11-25T12:00:00Z"
+      }
+    ],
+    "notes": []
+  },
+  "answer_key": {
+    "root_cause": "mis_received_asn",
+    "release_holds": true,
+    "related_sku": null,
+    "action": "correct_receipt",
+    "on_hand_delta": -14,
+    "new_atp": 0,
+    "manager_signoff_required": false
+  }
+}

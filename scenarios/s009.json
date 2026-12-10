@@ -1,0 +1,292 @@
+{
+  "id": "s009",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0112",
+    "sku": "PRO-01",
+    "at": "2026-11-23T10:00:00Z",
+    "message": "Picker found an empty bay for PRO-01 at S0112. App shows 11 available to promise."
+  },
+  "data": {
+    "skus": {
+      "PRO-01": {
+        "sku": "PRO-01",
+        "description": "Protein bar 12 ct, Chocolate",
+        "unit_cost_usd": 14.2,
+        "case_pack": 6,
+        "family": "PRO",
+        "perishable": false
+      },
+      "PRO-03": {
+        "sku": "PRO-03",
+        "description": "Protein bar 12 ct, Cookie dough",
+        "unit_cost_usd": 14.2,
+        "case_pack": 6,
+        "family": "PRO",
+        "perishable": false
+      }
+    },
+    "store_inventory": {
+      "store": "S0112",
+      "sku": "PRO-01",
+      "on_hand": 14,
+      "atp": 11,
+      "last_updated": "2026-11-23T09:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "counted_qty": 1,
+        "counted_at": "2026-11-23T10:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [],
+    "pos": [
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-16T01:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-16T02:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-16T08:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-16T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-16T10:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-17T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-17T03:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-17T03:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-17T03:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-17T10:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-17T10:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-18T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-18T01:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-18T04:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-18T04:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-18T04:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-18T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-19T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-19T01:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-19T07:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-19T08:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-19T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-19T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-20T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-20T02:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-20T07:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-20T08:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-20T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-20T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-21T00:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-03",
+        "qty": 1,
+        "ts": "2026-11-21T01:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-21T08:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-21T09:00:00Z"
+      },
+      {
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "ts": "2026-11-21T09:00:00Z"
+      }
+    ],
+    "shrink": [],
+    "transfers": [],
+    "holds": [
+      {
+        "order_id": "WEB-2849169",
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-24T15:00:00Z"
+      },
+      {
+        "order_id": "WEB-7452239",
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-24T05:00:00Z"
+      },
+      {
+        "order_id": "WEB-8908576",
+        "store": "S0112",
+        "sku": "PRO-01",
+        "qty": 1,
+        "promised_pickup": "2026-11-24T03:00:00Z"
+      }
+    ],
+    "notes": [
+      "Picker note: empty peg hooks, no packaging left behind."
+    ]
+  },
+  "answer_key": {
+    "root_cause": "unrecorded_shrink",
+    "release_holds": true,
+    "related_sku": null,
+    "action": "post_shrink",
+    "on_hand_delta": -13,
+    "shrink_reason_hint": "theft",
+    "new_atp": 0,
+    "manager_signoff_required": false
+  }
+}

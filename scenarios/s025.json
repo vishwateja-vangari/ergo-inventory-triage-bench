@@ -1,0 +1,288 @@
+{
+  "id": "s025",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0315",
+    "sku": "SAL-03",
+    "at": "2026-11-27T02:00:00Z",
+    "message": "Picker found an empty bay for SAL-03 at S0315. App shows 25 available to promise."
+  },
+  "data": {
+    "skus": {
+      "SAL-03": {
+        "sku": "SAL-03",
+        "description": "Salad kit 11 oz, Southwest",
+        "unit_cost_usd": 2.35,
+        "case_pack": 9,
+        "family": "SAL",
+        "perishable": true
+      },
+      "SAL-02": {
+        "sku": "SAL-02",
+        "description": "Salad kit 11 oz, Asian",
+        "unit_cost_usd": 2.35,
+        "case_pack": 9,
+        "family": "SAL",
+        "perishable": true
+      }
+    },
+    "store_inventory": {
+      "store": "S0315",
+      "sku": "SAL-03",
+      "on_hand": 26,
+      "atp": 25,
+      "last_updated": "2026-11-27T01:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "counted_qty": 2,
+        "counted_at": "2026-11-27T02:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [
+      {
+        "asn_id": "ASN-281248",
+        "store": "S0315",
+        "sku": "SAL-03",
+        "shipped_qty": 3,
+        "shipped_uom": "EACH",
+        "received_qty": 3,
+        "received_uom": "CASE",
+        "received_at": "2026-11-25T04:00:00Z"
+      }
+    ],
+    "pos": [
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-19T17:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-19T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-19T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-19T23:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-20T01:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-20T02:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-20T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-20T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-21T00:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-21T16:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-21T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-21T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-21T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-22T00:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-22T17:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-22T21:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-22T21:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-22T23:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-23T01:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-23T17:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-23T19:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-23T22:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-24T02:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-24T02:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-24T02:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-24T16:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-24T18:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-24T18:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "ts": "2026-11-24T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-24T20:00:00Z"
+      },
+      {
+        "store": "S0315",
+        "sku": "SAL-02",
+        "qty": 1,
+        "ts": "2026-11-25T02:00:00Z"
+      }
+    ],
+    "shrink": [
+      {
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "reason": "damage",
+        "ts": "2026-11-07T02:00:00Z"
+      }
+    ],
+    "transfers": [],
+    "holds": [
+      {
+        "order_id": "WEB-1280994",
+        "store": "S0315",
+        "sku": "SAL-03",
+        "qty": 1,
+        "promised_pickup": "2026-11-27T13:00:00Z"
+      }
+    ],
+    "notes": []
+  },
+  "answer_key": {
+    "root_cause": "mis_received_asn",
+    "release_holds": false,
+    "related_sku": null,
+    "action": "correct_receipt",
+    "on_hand_delta": -24,
+    "new_atp": 1,
+    "manager_signoff_required": false
+  }
+}

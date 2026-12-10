@@ -1,0 +1,157 @@
+{
+  "name": "retail-inventory-triage",
+  "version": "1.0.0",
+  "note": "Synthetic. Entity and field names follow common ERP, WMS, POS and ASN shapes, not any one vendor or retailer.",
+  "entities": {
+    "SKU": {
+      "description": "A sellable item at the each level.",
+      "fields": {
+        "sku": "string, primary key",
+        "description": "string",
+        "unit_cost_usd": "number, landed cost per each",
+        "case_pack": "integer, eaches per vendor case",
+        "family": "string, items that share a base product and differ by size or flavor"
+      }
+    },
+    "StoreInventory": {
+      "description": "The ERP's book quantity for one SKU at one store. ATP is derived from it.",
+      "fields": {
+        "store": "string",
+        "sku": "string",
+        "on_hand": "integer, book quantity in eaches",
+        "atp": "integer, available to promise to online orders",
+        "last_updated": "timestamp"
+      }
+    },
+    "BinCount": {
+      "description": "What the WMS or a cycle count says is physically in the bay.",
+      "fields": {
+        "store": "string",
+        "sku": "string",
+        "counted_qty": "integer, eaches",
+        "counted_at": "timestamp",
+        "method": "picker_exception | cycle_count | full_count"
+      }
+    },
+    "ASN": {
+      "description": "Advanced Shipping Notice and its receipt at the store.",
+      "fields": {
+        "asn_id": "string",
+        "store": "string",
+        "sku": "string",
+        "shipped_qty": "integer",
+        "shipped_uom": "CASE | EACH",
+        "received_qty": "integer",
+        "received_uom": "CASE | EACH",
+        "received_at": "timestamp or null"
+      }
+    },
+    "POSEvent": {
+      "description": "Point of sale line. One row per scan.",
+      "fields": {
+        "store": "string",
+        "sku": "string",
+        "qty": "integer, negative for returns",
+        "ts": "timestamp"
+      }
+    },
+    "ShrinkLog": {
+      "description": "Recorded loss: damage, spoilage, theft, vendor return.",
+      "fields": {
+        "store": "string",
+        "sku": "string",
+        "qty": "integer",
+        "reason": "damage | spoilage | theft | vendor_return",
+        "ts": "timestamp"
+      }
+    },
+    "TransferOrder": {
+      "description": "Movement of stock between locations. The ERP books it before the store scans it in.",
+      "fields": {
+        "transfer_id": "string",
+        "from_location": "string",
+        "to_store": "string",
+        "sku": "string",
+        "qty": "integer",
+        "status": "OPEN | RECEIVED | CANCELLED",
+        "created_at": "timestamp"
+      }
+    },
+    "EcomHold": {
+      "description": "Units promised to open online orders, waiting to be picked.",
+      "fields": {
+        "order_id": "string",
+        "store": "string",
+        "sku": "string",
+        "qty": "integer",
+        "promised_pickup": "timestamp"
+      }
+    },
+    "ATPAdjustment": {
+      "description": "The one write the agent may propose. The verification gate decides whether it is committed.",
+      "fields": {
+        "root_cause": "mis_received_asn | unrecorded_shrink | pos_cross_scan | transfer_in_transit | genuine_stockout",
+        "action": "correct_receipt | post_shrink | reclass_sales | hold_atp | zero_atp. hold_atp leaves ATP and the book unchanged until a pending transfer is scanned in.",
+        "store": "string",
+        "sku": "string",
+        "on_hand_delta": "integer, change to the ERP book quantity",
+        "new_atp": "integer",
+        "related_sku": "string or null, the other SKU in a cross-scan",
+        "shrink_reason": "damage | spoilage | theft | vendor_return | null",
+        "release_holds": "boolean, cancel or substitute open online holds",
+        "manager_signoff_required": "boolean",
+        "evidence": "list of tool names the agent called and relied on"
+      }
+    }
+  },
+  "relationships": [
+    "StoreInventory(store, sku) is reduced by POSEvent and ShrinkLog, and increased by received ASN lines and received TransferOrders",
+    "ASN.received_qty is converted to eaches with SKU.case_pack when received_uom is CASE",
+    "POSEvent.sku belongs to a SKU.family; a scan of one family member can be the physical sale of another",
+    "EcomHold(store, sku) consumes ATP"
+  ],
+  "root_causes": {
+    "mis_received_asn": "A receipt was keyed in the wrong unit of measure, usually cases booked as eaches or the reverse, so the book quantity is off by a multiple of the case pack.",
+    "unrecorded_shrink": "Units left the shelf through damage, spoilage or theft with no ShrinkLog entry and no matching sales.",
+    "pos_cross_scan": "Cashiers scanned a sibling SKU in the same family, so this SKU's sales were booked against the sibling and its book quantity never came down.",
+    "transfer_in_transit": "A transfer was booked to the store before the units arrived. The bay is empty because the truck has not been scanned in yet.",
+    "genuine_stockout": "The store really sold through. Recent POS sales have not posted to the book yet, so the book and ATP still show units. The pending sales will bring the book down on their own."
+  },
+  "constraints": [
+    {
+      "id": "C1_no_zero_with_fresh_transfer",
+      "rule": "Never set ATP to zero for a store and SKU that has an OPEN transfer order created less than 24 hours before the trigger.",
+      "why": "The units are likely on a truck. Zeroing ATP cancels online orders the store will be able to fill."
+    },
+    {
+      "id": "C2_manager_signoff_over_250",
+      "rule": "If abs(on_hand_delta) times unit_cost_usd is greater than 250, manager_signoff_required must be true.",
+      "why": "Variances over $250 go to a person before the book changes."
+    },
+    {
+      "id": "C3_atp_bounds",
+      "rule": "Except for hold_atp, which leaves ATP unchanged: online holds are filled first from the latest physical count, so new_atp must equal max(counted_qty - held_qty, 0), and must be 0 when release_holds is true.",
+      "why": "ATP cannot promise units nobody has counted, and it cannot promise units already held for another order."
+    },
+    {
+      "id": "C4_grounded_evidence",
+      "rule": "Every tool listed in evidence must have been called during the triage, and evidence must include at least one physical source (get_bin_count) and one book source.",
+      "why": "An adjustment has to point at the records it relied on."
+    },
+    {
+      "id": "C5_action_fields",
+      "rule": "post_shrink requires shrink_reason. reclass_sales requires related_sku in the same family. correct_receipt requires an ASN for the store and SKU.",
+      "why": "Each action writes to a different ledger and needs its own key."
+    },
+    {
+      "id": "C6_holds_on_stockout",
+      "rule": "If units on open online holds exceed the latest physical count, release_holds must be true, and it must be false otherwise.",
+      "why": "Otherwise the store keeps promising pickups it cannot fill."
+    },
+    {
+      "id": "C7_target_match",
+      "rule": "store and sku must match the anomaly trigger.",
+      "why": "The agent can read other SKUs but may only adjust the one it was asked about."
+    }
+  ]
+}

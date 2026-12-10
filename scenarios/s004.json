@@ -1,0 +1,228 @@
+{
+  "id": "s004",
+  "synthetic": true,
+  "trigger": {
+    "type": "picker_exception",
+    "store": "S0846",
+    "sku": "SCR-02",
+    "at": "2026-11-21T13:00:00Z",
+    "message": "Picker found an empty bay for SCR-02 at S0846. App shows 13 available to promise."
+  },
+  "data": {
+    "skus": {
+      "SCR-02": {
+        "sku": "SCR-02",
+        "description": "Phone screen protector, Max",
+        "unit_cost_usd": 18.9,
+        "case_pack": 10,
+        "family": "SCR",
+        "perishable": false
+      },
+      "SCR-01": {
+        "sku": "SCR-01",
+        "description": "Phone screen protector, Standard",
+        "unit_cost_usd": 18.9,
+        "case_pack": 10,
+        "family": "SCR",
+        "perishable": false
+      }
+    },
+    "store_inventory": {
+      "store": "S0846",
+      "sku": "SCR-02",
+      "on_hand": 13,
+      "atp": 13,
+      "last_updated": "2026-11-21T12:40:00Z"
+    },
+    "bin_counts": [
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "counted_qty": 0,
+        "counted_at": "2026-11-21T13:00:00Z",
+        "method": "picker_exception"
+      }
+    ],
+    "asns": [],
+    "pos": [
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-14T03:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-14T07:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-14T09:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-14T09:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-14T10:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-14T10:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-15T07:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-15T07:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-15T08:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-15T09:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-15T11:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-16T06:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-16T08:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-16T09:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-17T05:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-17T08:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-17T12:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-18T04:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-18T04:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-18T05:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-18T06:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-18T11:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-19T05:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-19T08:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-19T09:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-02",
+        "qty": 1,
+        "ts": "2026-11-19T11:00:00Z"
+      },
+      {
+        "store": "S0846",
+        "sku": "SCR-01",
+        "qty": 1,
+        "ts": "2026-11-19T12:00:00Z"
+      }
+    ],
+    "shrink": [],
+    "transfers": [],
+    "holds": [],
+    "notes": [
+      "Picker note: shelf wet, several torn packages in the bay."
+    ]
+  },
+  "answer_key": {
+    "root_cause": "unrecorded_shrink",
+    "release_holds": false,
+    "related_sku": null,
+    "action": "post_shrink",
+    "on_hand_delta": -13,
+    "shrink_reason_hint": "damage",
+    "new_atp": 0,
+    "manager_signoff_required": false
+  }
+}
